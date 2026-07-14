@@ -1,0 +1,24 @@
+{
+  "name": "sit725-2026-w2",
+  "version": "1.0.0",
+  "description": "sit725 week 2 prac",
+  "homepage": "https://github.com/zivan-c/SIT725_Week2_s226495017#readme",
+  "bugs": {
+    "url": "https://github.com/zivan-c/SIT725_Week2_s226495017/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zivan-c/SIT725_Week2_s226495017.git"
+  },
+  "license": "MIT",
+  "author": "Merrick Zivan Malong",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
